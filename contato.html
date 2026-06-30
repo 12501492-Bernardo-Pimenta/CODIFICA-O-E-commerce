@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato — Authentic Clothing</title>
+  <link rel="icon" href="imagens e video site/logo/logo-1.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="imagens e video site/logo/logo-1.png" alt="Authentic Clothing">
+        <span>Authentic Clothing</span>
+      </a>
+      <nav class="nav-principal">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="quem-somos.html">Quem Somos</a></li>
+          <li><a href="produtos.html">Produtos</a></li>
+          <li><a href="busca.html">Busca</a></li>
+          <li><a href="contato.html" aria-current="page">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="acoes">
+        <a href="pedidos.html" class="ic" title="Carrinho">🛒<span class="badge">2</span></a>
+        <a href="cadastro.html" class="btn">Entrar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container secao" style="padding-top:0">
+    <nav class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <span class="atual">Contato</span>
+    </nav>
+
+    <div class="secao-titulo">
+      <span class="olho">Fale com a gente</span>
+      <h1>Contato</h1>
+      <p>Nossa equipe está pronta para ajudar com dúvidas, trocas, sugestões ou qualquer outra necessidade. Resposta em até 24 horas úteis.</p>
+    </div>
+
+    <div class="form-layout">
+      <aside class="form-info">
+        <div class="item">
+          <span class="ic">📍</span>
+          <div>
+            <h4>Endereço</h4>
+            <p>Av. das Nações, 1000 — Centro<br>São Paulo, SP — 01010-000</p>
+          </div>
+        </div>
+        <div class="item">
+          <span class="ic">✉️</span>
+          <div>
+            <h4>E-mail</h4>
+            <p>contato@authenticclothing.com.br</p>
+          </div>
+        </div>
+        <div class="item">
+          <span class="ic">📞</span>
+          <div>
+            <h4>Telefone</h4>
+            <p>(11) 4000-1234<br>WhatsApp: (11) 99999-0000</p>
+          </div>
+        </div>
+        <div class="item">
+          <span class="ic">🕐</span>
+          <div>
+            <h4>Horário</h4>
+            <p>Seg a sex, 9h às 18h · Sáb, 9h às 13h</p>
+          </div>
+        </div>
+      </aside>
+
+      <div class="form-card">
+        <form class="form-grid" onsubmit="return false">
+          <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" placeholder="Seu nome" required>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="voce@email.com" required>
+          </div>
+          <div class="campo">
+            <label for="tel">Telefone</label>
+            <input type="tel" id="tel" placeholder="(11) 90000-0000">
+          </div>
+          <div class="campo">
+            <label for="assunto">Assunto</label>
+            <select id="assunto">
+              <option>Dúvida sobre pedido</option>
+              <option>Troca ou devolução</option>
+              <option>Sugestão</option>
+              <option>Parcerias</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="campo full">
+            <label for="msg">Mensagem</label>
+            <textarea id="msg" placeholder="Escreva sua mensagem..." required></textarea>
+          </div>
+          <div class="campo-check full">
+            <input type="checkbox" id="aceite" required>
+            <label for="aceite">Li e aceito a <a href="#">política de privacidade</a>.</label>
+          </div>
+          <div class="campo full">
+            <button type="submit" class="btn btn-bloco">Enviar mensagem</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grid">
+        <div>
+          <a href="index.html" class="logo"><img src="imagens e video site/logo/logo-1.png" alt=""> Authentic Clothing</a>
+          <p>Moda autêntica que expressa quem você é. Qualidade e estilo em cada peça.</p>
+          <div class="redes">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="YouTube">▶️</a>
+            <a href="#" aria-label="Instagram">📷</a>
+          </div>
+        </div>
+        <div>
+          <h4>Atendimento</h4>
+          <ul>
+            <li><a href="cadastro.html">Meus dados</a></li>
+            <li><a href="pedidos.html">Meus pedidos</a></li>
+            <li><a href="#">Meus favoritos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Políticas</h4>
+          <ul>
+            <li><a href="#">Termos de uso</a></li>
+            <li><a href="#">Trocas e devolução</a></li>
+            <li><a href="#">Retirada na loja</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Minha conta</h4>
+          <ul>
+            <li><a href="pedidos.html">Status do pedido</a></li>
+            <li><a href="#">Devolução</a></li>
+            <li><a href="pedidos.html">Rastrear meu pedido</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape-base">© 2026 Authentic Clothing. Projeto acadêmico — todos os direitos reservados.</div>
+    </div>
+  </footer>
+
+</body>
+</html>
